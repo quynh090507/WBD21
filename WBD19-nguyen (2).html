@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje stránka o Boženě Němcové</title>
+  <style>
+   .tab-switch, .tabs p { display: none; } /* schová inputy s classou tab-switch  a všechny odstavce uvnitř classy tabs */
+    #uvod:checked ~ .život { display: block; } /* zobrazí odstavec s classou XXX, který sousedí a následuje vybraný radio button s id XXX, XXX nahraďte vaší classou/id a zkopírujte pro každý odstavec */
+    #data:checked ~ .data { display: block; }
+    #zacatek:checked ~ .období { display: block; }
+    body {margin: 0;}
+    section {
+        background-color: rgb(5, 73, 151);
+        padding: 12px;
+    }
+    h1 {text-align: center;}
+    .tabs {
+        max-width: 800px;
+        margin: 60px auto 120px auto;
+    }
+    .tabs p {
+        padding: 12px;
+        background-color: rgb(94, 145, 255);
+        border: 5px solid rgb(248, 16, 16);
+        border-radius: 24px;
+        margin: 0;
+        font-size: 24px;
+        line-height: 150%;
+    }
+    img {float: left; height: 240px; margin: 0;}
+    .tab-head {
+        padding: 12px;
+        background-color: rgb(94, 145, 255);
+        border: 5px solid rgb(248, 16, 16);
+        border-radius: 24px;
+        margin: 0;
+        font-size: 24px;
+        display: inline-block;
+        position: relative;
+        top: 5px;
+        left: 20px;
+        cursor: pointer;
+    }
+     .tab-switch:checked + label { border-bottom-color: rgb(248, 16, 16)}
+    </style>
+</head>
+<body>
+<section>
+ 
+<h1>Božena Němcová</h1>
+<div class="tabs">
+    <input type="radio" name="tab-switch" class="tab-switch" id="Úvod">
+    <label class="tab-head" for="Úvod">Úvod</label>
+    <input type="radio" name="tab-switch" class="tab-switch" id="data">
+    <label class="tab-head" for="data">data</label>
+    <input type="radio" name="tab-switch" class="tab-switch" id="Období">
+    <label class="tab-head" for="Období">zacatek</label>
+ 
+    <p class="život">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Bo%C5%BEena_N%C4%9Bmcov%C3%A1_%E2%80%93_Jan_Vil%C3%ADmek_%E2%80%93_%C4%8Cesk%C3%A9_album_%28cropped%29.jpg/250px-Bo%C5%BEena_N%C4%9Bmcov%C3%A1_%E2%80%93_Jan_Vil%C3%ADmek_%E2%80%93_%C4%8Cesk%C3%A9_album_%28cropped%29.jpg" alt="">
+  Přesné datum a místo narození Boženy Němcové dosud není známo. Existuje o nich několik teorií.
+</p>
+  <p class="data">
+    Již v roce 1837 jí rodiče našli ženicha Josefa Němce, podstatně staršího než ona sama.
+  </p>
+  <p class="období">
+    V Praze začala Božena Němcová pod vlivem básníků Václava Bolemíra Nebeského a Karla Jaromíra Erbena psát česky.
+</p>
+ 
+  </div>
+</section>
+</body>
+</html>

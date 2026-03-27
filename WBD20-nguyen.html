@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS transformace</title>
+  <style>
+    html {
+      color: rgb(0, 255, 234);
+      background: rgba(49, 168, 236, 0.986);
+      text-align: center;
+    }
+  </style>
+  <style>
+
+body {
+        font-family: "Poppins";
+        align-content: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .wrapper {
+      width: 800px;
+      height: 420px;
+      border: 5px solid rgb(12, 163, 250);
+      border-radius: 24px;
+      margin: auto;
+      background: rgb(66, 255, 255);
+      padding: 24px;
+      box-sizing: border-box;
+      display: flex;
+      gap: 24px;
+      overflow: scroll;
+    }
+    .box {
+        flex-shrink: 0;
+        height: 100%;
+        width: 320px;
+        border: 5px solid rgb(7, 135, 255);
+        box-sizing: border-box;
+        border-radius: 24px;
+        background: rgb(8, 111, 245);
+        overflow: hidden;
+    }
+    .graphics {
+        width: 100%;
+        height: 200px;
+    }
+    .graphics img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .text h2 { margin: 0; margin-bottom: 8px;}
+    .text p { margin: 0;}
+    .text { padding: 12px;}
+  </style>
+</head>
+<body>
+  <input type="radio" name="transform" id="zvetseni">
+  <label for="zvetseni">Zvětšit</label>
+  
+  <input type="radio" name="transform" id="otoceni">
+<label for="otoceni">Otočit</label>
+
+<input type="radio" name="transform" id="jas">
+<label for="jas">Jas</label>
+
+<input type="radio" name="transform" id="zadne" checked>
+<label for="zadne">Bez transformace</label>
+
+  <img src="https://cataas.com/cat" alt="obrázek">
+
+  <style>
+    img { display: block; margin: 80px auto; }
+input { display: none; }
+label {
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  background: rgb(7, 63, 136);
+  border: 5px solid rgb(4, 244, 252);
+
+  img { transition: all 0.5s ease; }
+
+}
+input#zvetseni:checked ~ img { transform: scale(120%); }
+input#otoceni:checked ~ img { transform: rotate(180deg); }
+input#jas:checked ~ img { filter: brightness(250%);  }
+
+  </style>
+</body>
+</html>
